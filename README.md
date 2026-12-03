@@ -1,2 +1,2 @@
-# Shivam THakur H252575
+# Shivam Thakur H252575
 # MCA AI/ML 
